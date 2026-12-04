@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.png" alt="Meaow Technologies Banner" width="760" />
+  <img src="../assets/banner.png" alt="Meaow Technologies Banner" width="760" />
 
   <h1>Meaow Technologies</h1>
 
@@ -36,7 +36,7 @@
     <td width="50%" valign="top">
       <div align="center">
         <a href="https://github.com/Meaow-Technologies/TWATF-Reader">
-          <img src="assets/twatf-banner.jpg" alt="TWATF Reader" width="100%" />
+          <img src="../assets/twatf-banner.jpg" alt="TWATF Reader" width="100%" />
         </a>
         <h3><a href="https://github.com/Meaow-Technologies/TWATF-Reader">TWATF Reader</a></h3>
         <p>
@@ -58,7 +58,7 @@
     <td width="50%" valign="top">
       <div align="center">
         <a href="https://github.com/Meaow-Technologies/HTBASW-Reader">
-          <img src="assets/htbasw-cover.png" alt="HTBASW Reader" width="195" />
+          <img src="../assets/htbasw-cover.png" alt="HTBASW Reader" width="195" />
         </a>
         <h3><a href="https://github.com/Meaow-Technologies/HTBASW-Reader">HTBASW Reader</a></h3>
         <p>
@@ -103,7 +103,7 @@ A calm, lightweight, and customizable EPUB reader designed around a distraction-
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/MrMeaow46">
-        <img src="assets/meaow-avatar.png" alt="MrMeaow46" width="96" />
+        <img src="../assets/meaow-avatar.png" alt="MrMeaow46" width="96" />
       </a>
       <br />
       <strong><a href="https://github.com/MrMeaow46">MrMeaow46</a></strong>
@@ -112,7 +112,7 @@ A calm, lightweight, and customizable EPUB reader designed around a distraction-
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/KleinDokja23/">
-        <img src="assets/lx-avatar.png" alt="TheLX23" width="96" />
+        <img src="../assets/lx-avatar.png" alt="TheLX23" width="96" />
       </a>
       <br />
       <strong><a href="https://github.com/KleinDokja23/">TheLX23</a></strong>
